@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LFunctionGaussian.gaussHat_eq",
+    "LFunctionGaussian.integrable_archTerm",
+    "LFunctionGaussian.summable_primePowerSum",
+    "LFunctionGaussian.summable_zero_sum",
+    "LFunctionGaussian.gaussian_explicit_formula",
+    "LFunctionGaussian.GRH_iff_arithSide_nonneg",
+    "LFunctionGaussian.twoPoint_of_GRH",
+    "LFunctionGaussian.GRH_iff_twoPoint",
+    "LFunctionGaussian.GRH_iff_arithSide_bound",
+    "LFunctionGaussian.GRH_iff_primePowerSum_bound",
+    "LFunctionGaussian.GRH_iff_primeSum_bound",
+    "LFunctionGaussian.norm_archTerm_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Gaussian explicit formula and Gaussian criteria for the Riemann hypothesis of a Dirichlet L-function"
+  description: >-
+    Let chi be a primitive Dirichlet character modulo q > 1 and kappa = 0 or 1 according as chi
+    is even or odd. For b > 0 and real alpha let g(u) = exp(-b u^2 - i alpha u) and
+    G(z) = integral of g(u) exp(i z u) du = sqrt(pi/b) exp(-(z - alpha)^2 / (4b)). The
+    formalization proves the explicit formula for this test function: the sum of
+    m_rho G((rho - 1/2)/i) over the zeros rho of L(s, chi) with 0 < Re rho < 1, m_rho the
+    multiplicity, converges absolutely and equals A = W + log(q/pi) - S, where
+    W = (1/(2 pi)) integral of G(r) Re psi(1/4 + kappa/2 + i r/2) dr (psi the digamma function)
+    and S = sum over n of Lambda(n) n^(-1/2) (chi(n) g(log n) + conj(chi(n)) g(-log n)). It then
+    proves that the Riemann hypothesis for L(s, chi) (every zero with 0 < Re s < 1 has
+    Re s = 1/2) is equivalent to each of: Re A >= 0 for all 0 < b <= 1 and all alpha; for every
+    alpha, |A| <= C sqrt(pi/b) on 0 < b <= 1 for some C; the same bound for S; the same bound
+    for the sum T over primes only. It also proves a two-point inequality
+    (Re A(alpha + h))^2 <= exp(h^2/(2b)) Re A(alpha) Re A(alpha + 2h) under that hypothesis, and
+    the converse under the additional hypothesis that for every 0 < b <= 1 there is alpha_0 with
+    Re A(alpha_0) > 0. The explicit formula for compactly supported test functions is taken from
+    the Lean library zeta23 of anthropics/formal-math, the relevant part of which is included
+    here, ported to Lean 4.35.0.
+  authors:
+    - "James Campbell Ross Stuart Kerr"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "James Campbell Ross Stuart Kerr"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11M26", "11M20", "11M06", "68V20"]
+
+sources:
+  - title: "A Gaussian form of Weil's positivity criterion for Dirichlet L-functions"
+    authors:
+      - "James Campbell Ross Stuart Kerr"
+    id: "doi:10.5281/zenodo.24875223"
+    type: "paper"
+    location: "Theorems 1 to 4 and the formula for G in Section 1"
+    relationship: "formalizes"
+    note: >-
+      The paper states the results and outlines the proofs; it was written by the same
+      author together with the Lean development and refers to it. The compared Lean theorems
+      are Theorems 1, 2, 3 and 4 of the paper. Theorem 5 (the product of zeta and L(s, chi_5))
+      is proved in the proof modules of this repository but is not among the compared
+      theorems.
+  - title: "More than two thirds of the zeta zeros are simple and on the critical line"
+    authors:
+      - "L. Alpöge"
+      - "R. Furman"
+    id: "arXiv:2608.13637"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The paper that the Lean library zeta23 accompanies. The present result uses that
+      library's formalized explicit formula for L(s, chi) with compactly supported test
+      functions, not the theorems of this paper.
+
+related_formalizations:
+  - id: "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23"
+    relationship: "builds-on"
+    note: >-
+      The dependency the proof is built on (Apache-2.0, Copyright 2026 Anthropic, PBC). Its
+      theorems Zeta23.ThmE.EF_lit_chi_L (explicit formula for a primitive Dirichlet character
+      and twice continuously differentiable compactly supported test functions), the local
+      count of zeros and the bounds for the gamma factor are used. Upstream is on Lean
+      v4.33.0-rc2 and is not in Lean's module system, so the import closure of what the proof
+      uses (105 modules) is included in this repository under Zeta23/, with the original
+      module names and headers, ported to Lean 4.35.0 / Mathlib v4.35.0 and to the module
+      system. 14 of the files needed edits beyond the module header (26 places: imports,
+      renamed Mathlib lemmas, small proof steps); no statement was changed. NOTICE and
+      PORTING.md give the details.
+  - id: "https://github.com/QuantQJ/lfunction-gaussian-lean/tree/5e93eb51e34763aa7dab259e854e5e9616f078b2"
+    relationship: "adapts"
+    note: >-
+      Origin of the proof, by the same author: the repository of the paper. Its sixteen Lean
+      files (folder lg/) are ported here to Lean 4.35.0 and to the module system with no
+      change other than the module header (PORTING.md). There they are compiled against
+      zeta23 as an external checkout on Lean v4.33.0-rc2.
+  - id: "https://github.com/QuantQJ/weil-gaussian-lean/tree/4c72ebdd5a530f2b1439dd09662f430ac305eac0"
+    relationship: "builds-on"
+    note: >-
+      By the same author: the same three criteria for the Riemann zeta function. Seven of the
+      sixteen proof files are taken from it (two with small changes) and the declarations of
+      PrimePowerBound.lean are copied from two of its files, as recorded in the NOTICE of
+      lfunction-gaussian-lean.
+  - id: "https://github.com/ChironTheCentaur/rh-lab-littlewood-mod4"
+    relationship: "independent"
+    note: >-
+      Another Lean development that applies Zeta23.ThmE.EF_lit_chi_L, to the character modulo
+      4 with a test function of Ingham. No Gaussian test function and no criterion. Not
+      compiled or compared here.
+
+status:
+  scope: >-
+    Twelve compared theorems: the closed form of G, Theorem 1 (three convergence statements
+    and the explicit formula), Theorem 2, Theorem 3 (a) and (b), Theorem 4 (i), (ii), (iii) and
+    the bound for W. Theorem 3(b) carries its hypothesis (a positive value of Re A at each
+    width 0 < b <= 1) as an explicit argument. Theorem 5 of the paper is proved in the proof
+    modules (LGauss/Product.lean, LGauss/Sqrt5.lean) and is outside the compared set. Not
+    formalized: the three rewritings listed in README.md under "Not formalized".
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  main_results:
+    - declaration: "LFunctionGaussian.gaussHat_eq"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.integrable_archTerm"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.summable_primePowerSum"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.summable_zero_sum"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.gaussian_explicit_formula"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.GRH_iff_arithSide_nonneg"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.twoPoint_of_GRH"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.GRH_iff_twoPoint"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.GRH_iff_arithSide_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.GRH_iff_primePowerSum_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.GRH_iff_primeSum_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+    - declaration: "LFunctionGaussian.norm_archTerm_le"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["not recorded"]
+      framework: "n/a"
+      tool_setup: >-
+        Proof development (the sixteen proof files, in QuantQJ/lfunction-gaussian-lean): AI
+        coding agents working in a local Lean 4 / Mathlib checkout, directed by the author.
+    - method: "agent"
+      models: ["Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        This repository: the port of the sixteen proof files and of the 105 modules of zeta23
+        to Lean 4.35.0 / Mathlib v4.35.0 and to Lean's module system (PORTING.md),
+        Challenge.lean, Solution.lean, Statements.lean, Verify.lean, the metadata files and the
+        build record in verification/.
+  notes: >-
+    A mix of human direction and AI agents. The Lean proofs were written by AI coding agents
+    and compiled locally. The library zeta23 is the work of its authors; how it was produced
+    is described in its own repository.
+
+fidelity:
+  divergences: >-
+    The Lean statements use Mathlib's DirichletCharacter.LFunction, analyticOrderAt (for the
+    multiplicity), Complex.digamma, ArithmeticFunction.vonMangoldt, the Bochner integral and
+    tsum. The sum over zeros is a tsum over the subtype of zeros with 0 < Re < 1, each term
+    multiplied by the multiplicity. A tsum or integral that does not converge is 0 in
+    Mathlib; this is why the three convergence statements of Theorem 1 are separate compared
+    theorems. Summable for a complex family is absolute convergence. G is defined as the
+    integral; its closed form is the compared theorem gaussHat_eq. The parity kappa is defined
+    as 0 if chi is even and 1 otherwise; for a Dirichlet character "otherwise" is "odd". The
+    statements take a hypothesis 1 < q and an instance NeZero q. The paper writes the bounds as
+    C sqrt(pi/b); the Lean statements write sqrt(pi/b) * C, and the bound for W as
+    sqrt(pi/b) * (C * (9 + 2 alpha^2)). The explicit formula for compactly supported test
+    functions on which the proof rests is the formal statement of zeta23; its comparison with
+    the printed statement in the literature (Iwaniec and Kowalski, Theorem 5.12) is that
+    library's.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The Lean statements and proofs have not been reviewed by a third party. Mechanical checks
+    recorded in verification/: full build, axioms of the twelve theorems, keyword search,
+    check of the port against the two source repositories, and comparison of the elaborated
+    Challenge and Solution statements. Comparator was not run locally.
+
+alignment:
+  namespace: "LFunctionGaussian"
+  statements:
+    - source: "Section 1, formula for G_{b,alpha}"
+      lean: "LFunctionGaussian.gaussHat_eq"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, convergence of the integral defining W"
+      lean: "LFunctionGaussian.integrable_archTerm"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, convergence of the series defining S"
+      lean: "LFunctionGaussian.summable_primePowerSum"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, convergence of the sum over zeros"
+      lean: "LFunctionGaussian.summable_zero_sum"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, equation (1)"
+      lean: "LFunctionGaussian.gaussian_explicit_formula"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 2"
+      lean: "LFunctionGaussian.GRH_iff_arithSide_nonneg"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 3(a)"
+      lean: "LFunctionGaussian.twoPoint_of_GRH"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 3(b)"
+      lean: "LFunctionGaussian.GRH_iff_twoPoint"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 4(i)"
+      lean: "LFunctionGaussian.GRH_iff_arithSide_bound"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 4(ii)"
+      lean: "LFunctionGaussian.GRH_iff_primePowerSum_bound"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 4(iii)"
+      lean: "LFunctionGaussian.GRH_iff_primeSum_bound"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 4, last sentence"
+      lean: "LFunctionGaussian.norm_archTerm_le"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib, and on zeta23 of anthropics/formal-math (Apache-2.0, Copyright
+  2026 Anthropic, PBC), which in turn includes files derived from PrimeNumberTheoremAnd
+  (Apache-2.0, the PrimeNumberTheoremAnd contributors).

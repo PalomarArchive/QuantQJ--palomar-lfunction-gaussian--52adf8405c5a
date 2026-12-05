@@ -1,0 +1,801 @@
+def LFunctionGaussian.gauss : (b α u : Real) → Complex :=
+fun (b α u : Real) =>
+  Complex.exp
+    (@HSub.hSub.{0, 0, 0} Complex Complex Complex (@instHSub.{0} Complex Complex.instSub)
+      (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (@Neg.neg.{0} Complex Complex.instNeg (Complex.ofReal b))
+        (@HPow.hPow.{0, 0, 0} Complex Nat Complex
+          (@instHPow.{0, 0} Complex Nat
+            (@NPow.toPow.{0} Complex
+              (@Monoid.toNPow.{0} Complex (@Semiring.toMonoid.{0} Complex Complex.instSemiring))))
+          (Complex.ofReal u) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+      (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul) Complex.I
+          (Complex.ofReal α))
+        (Complex.ofReal u)))
+def LFunctionGaussian.gaussHat : (b α : Real) → (z : Complex) → Complex :=
+fun (b α : Real) (z : Complex) =>
+  @MeasureTheory.integral.{0, 0} Real Complex Complex.instNormedAddCommGroup
+    (@InnerProductSpace.toNormedSpace.{0, 0} Real Complex Real.instRCLike
+      (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Complex Complex.instNormedAddCommGroup)
+      instInnerProductSpaceRealComplex)
+    (@MeasureTheory.MeasureSpace.toMeasurableSpace.{0} Real Real.measureSpace)
+    (@MeasureTheory.MeasureSpace.volume.{0} Real Real.measureSpace) fun (u : Real) =>
+    @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul) (LFunctionGaussian.gauss b α u)
+      (Complex.exp
+        (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul) Complex.I z)
+          (Complex.ofReal u)))
+def LFunctionGaussian.gammaOf : (ρ : Complex) → Complex :=
+fun (ρ : Complex) =>
+  @HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+    (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+    (@HSub.hSub.{0, 0, 0} Complex Complex Complex (@instHSub.{0} Complex Complex.instSub) ρ
+      (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+        (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+        (@OfNat.ofNat.{0} Complex (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Complex (nat_lit 2) Complex.instNatCast LFunctionGaussian.gammaOf._proof_1))))
+    Complex.I
+def LFunctionGaussian.digammaWeight : (κ : Nat) → (r : Real) → Real :=
+fun (κ : Nat) (r : Real) =>
+  Complex.re
+    (Complex.digamma
+      (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+        (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+          (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+            (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+            (@OfNat.ofNat.{0} Complex (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Complex (nat_lit 4) Complex.instNatCast
+                LFunctionGaussian.digammaWeight._proof_1)))
+          (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+            (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+            (@Nat.cast.{0} Complex Complex.instNatCast κ)
+            (@OfNat.ofNat.{0} Complex (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Complex (nat_lit 2) Complex.instNatCast LFunctionGaussian.gammaOf._proof_1))))
+        (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+          (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul) Complex.I
+            (Complex.ofReal r))
+          (@OfNat.ofNat.{0} Complex (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Complex (nat_lit 2) Complex.instNatCast LFunctionGaussian.gammaOf._proof_1)))))
+def LFunctionGaussian.archTerm : (κ : Nat) → (b α : Real) → Complex :=
+fun (κ : Nat) (b α : Real) =>
+  @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (@OfNat.ofNat.{0} Complex (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Complex (nat_lit 2) Complex.instNatCast LFunctionGaussian.gammaOf._proof_1))
+        (Complex.ofReal Real.pi)))
+    (@MeasureTheory.integral.{0, 0} Real Complex Complex.instNormedAddCommGroup
+      (@InnerProductSpace.toNormedSpace.{0, 0} Real Complex Real.instRCLike
+        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Complex Complex.instNormedAddCommGroup)
+        instInnerProductSpaceRealComplex)
+      (@MeasureTheory.MeasureSpace.toMeasurableSpace.{0} Real Real.measureSpace)
+      (@MeasureTheory.MeasureSpace.volume.{0} Real Real.measureSpace) fun (r : Real) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (LFunctionGaussian.gaussHat b α (Complex.ofReal r)) (Complex.ofReal (LFunctionGaussian.digammaWeight κ r)))
+def LFunctionGaussian.IsNontrivialZeroL : {q : Nat} →
+  [@NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q] →
+    (χ :
+        @DirichletCharacter.{0} Complex
+          (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+            (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+          q) →
+      (ρ : Complex) → Prop :=
+fun {q : Nat} [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q)
+    (ρ : Complex) =>
+  And
+    (@Eq.{1} Complex (@DirichletCharacter.LFunction q inst χ ρ)
+      (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero)))
+    (And
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (Complex.re ρ))
+      (@LT.lt.{0} Real Real.instLT (Complex.re ρ)
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+def LFunctionGaussian.zeroMultL : {q : Nat} →
+  [@NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q] →
+    (χ :
+        @DirichletCharacter.{0} Complex
+          (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+            (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+          q) →
+      (ρ : Complex) → Nat :=
+fun {q : Nat} [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q)
+    (ρ : Complex) =>
+  ENat.toNat
+    (@analyticOrderAt.{0, 0} Complex Complex
+      (@DenselyNormedField.toNontriviallyNormedField.{0} Complex Complex.instDenselyNormedField)
+      Complex.instNormedAddCommGroup
+      (@NonUnitalCStarAlgebra.toNormedSpace.{0} Complex
+        (@NonUnitalCommCStarAlgebra.toNonUnitalCStarAlgebra.{0} Complex
+          (@CommCStarAlgebra.toNonUnitalCommCStarAlgebra.{0} Complex instCommCStarAlgebraComplex)))
+      (@DirichletCharacter.LFunction q inst χ) ρ)
+def LFunctionGaussian.parity : {q : Nat} →
+  (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) →
+    Nat :=
+fun {q : Nat}
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) =>
+  @ite.{1} Nat (@DirichletCharacter.Even.{0} Complex Complex.commRing q χ)
+    (Classical.propDecidable (@DirichletCharacter.Even.{0} Complex Complex.commRing q χ))
+    (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+def LFunctionGaussian.primePowerSum : {q : Nat} →
+  (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) →
+    (b α : Real) → Complex :=
+fun {q : Nat}
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q)
+    (b α : Real) =>
+  @tsum.{0, 0} Complex Nat Complex.instAddCommMonoid
+    (@UniformSpace.toTopologicalSpace.{0} Complex
+      (@PseudoMetricSpace.toUniformSpace.{0} Complex
+        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+    (fun (n : Nat) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (Complex.ofReal
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@DFunLike.coe.{1, 1, 1} (@ArithmeticFunction.{0} Real Real.instZero) Nat (fun (x : Nat) => Real)
+              (@ArithmeticFunction.instFunLikeNat.{0} Real Real.instZero) ArithmeticFunction.vonMangoldt n)
+            (Real.sqrt (@Nat.cast.{0} Real Real.instNatCast n))))
+        (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@DirichletCharacter.{0} Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                q)
+              (ZMod q) (fun (x : ZMod q) => Complex)
+              (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+              χ
+              (@Nat.cast.{0} (ZMod q)
+                (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                  (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                    (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                n))
+            (LFunctionGaussian.gauss b α (Real.log (@Nat.cast.{0} Real Real.instNatCast n))))
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@RingHom.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              Complex (fun (x : Complex) => Complex)
+              (@RingHom.instFunLike.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              (@starRingEnd.{0} Complex Complex.instCommSemiring Complex.instStarRing)
+              (@DFunLike.coe.{1, 1, 1}
+                (@DirichletCharacter.{0} Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                  q)
+                (ZMod q) (fun (x : ZMod q) => Complex)
+                (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+                χ
+                (@Nat.cast.{0} (ZMod q)
+                  (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                    (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                      (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                  n)))
+            (LFunctionGaussian.gauss b α
+              (@Neg.neg.{0} Real Real.instNeg (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))))))
+    (SummationFilter.unconditional.{0} Nat)
+def LFunctionGaussian.primeSum : {q : Nat} →
+  (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) →
+    (b α : Real) → Complex :=
+fun {q : Nat}
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q)
+    (b α : Real) =>
+  @tsum.{0, 0} Complex Nat Complex.instAddCommMonoid
+    (@UniformSpace.toTopologicalSpace.{0} Complex
+      (@PseudoMetricSpace.toUniformSpace.{0} Complex
+        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+    (fun (n : Nat) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (Complex.ofReal
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@ite.{1} Real (Nat.Prime n) (Nat.decidablePrime n) (Real.log (@Nat.cast.{0} Real Real.instNatCast n))
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+            (Real.sqrt (@Nat.cast.{0} Real Real.instNatCast n))))
+        (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@DirichletCharacter.{0} Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                q)
+              (ZMod q) (fun (x : ZMod q) => Complex)
+              (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+              χ
+              (@Nat.cast.{0} (ZMod q)
+                (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                  (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                    (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                n))
+            (LFunctionGaussian.gauss b α (Real.log (@Nat.cast.{0} Real Real.instNatCast n))))
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@RingHom.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              Complex (fun (x : Complex) => Complex)
+              (@RingHom.instFunLike.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              (@starRingEnd.{0} Complex Complex.instCommSemiring Complex.instStarRing)
+              (@DFunLike.coe.{1, 1, 1}
+                (@DirichletCharacter.{0} Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                  q)
+                (ZMod q) (fun (x : ZMod q) => Complex)
+                (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+                χ
+                (@Nat.cast.{0} (ZMod q)
+                  (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                    (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                      (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                  n)))
+            (LFunctionGaussian.gauss b α
+              (@Neg.neg.{0} Real Real.instNeg (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))))))
+    (SummationFilter.unconditional.{0} Nat)
+def LFunctionGaussian.arithSide : {q : Nat} →
+  (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) →
+    (b α : Real) → Complex :=
+fun {q : Nat}
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q)
+    (b α : Real) =>
+  @HSub.hSub.{0, 0, 0} Complex Complex Complex (@instHSub.{0} Complex Complex.instSub)
+    (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+      (LFunctionGaussian.archTerm (@LFunctionGaussian.parity q χ) b α)
+      (Complex.ofReal
+        (Real.log
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@Nat.cast.{0} Real Real.instNatCast q) Real.pi))))
+    (@LFunctionGaussian.primePowerSum q χ b α)
+def LFunctionGaussian.GRH : {q : Nat} →
+  [@NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q] →
+    (χ :
+        @DirichletCharacter.{0} Complex
+          (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+            (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+          q) →
+      Prop :=
+fun {q : Nat} [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+    (χ :
+      @DirichletCharacter.{0} Complex
+        (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+          (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+        q) =>
+  ∀ (s : Complex),
+    @Eq.{1} Complex (@DirichletCharacter.LFunction q inst χ s)
+        (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero)) →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (Complex.re s) →
+        @LT.lt.{0} Real Real.instLT (Complex.re s)
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          @Eq.{1} Real (Complex.re s)
+            (@HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 2)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast LFunctionGaussian.gammaOf._proof_1)))
+@LFunctionGaussian.gaussHat_eq : ∀ {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α : Real) (z : Complex),
+  @Eq.{1} Complex (LFunctionGaussian.gaussHat b α z)
+    (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+      (Complex.ofReal
+        (Real.sqrt
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            Real.pi b)))
+      (Complex.exp
+        (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+          (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+          (@Neg.neg.{0} Complex Complex.instNeg
+            (@HPow.hPow.{0, 0, 0} Complex Nat Complex
+              (@instHPow.{0, 0} Complex Nat
+                (@NPow.toPow.{0} Complex
+                  (@Monoid.toNPow.{0} Complex (@Semiring.toMonoid.{0} Complex Complex.instSemiring))))
+              (@HSub.hSub.{0, 0, 0} Complex Complex Complex (@instHSub.{0} Complex Complex.instSub) z
+                (Complex.ofReal α))
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@OfNat.ofNat.{0} Complex (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Complex (nat_lit 4) Complex.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+            (Complex.ofReal b)))))
+@LFunctionGaussian.integrable_archTerm : ∀ {κ : Nat}
+  (hκ : @LE.le.{0} Nat instLENat κ (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α : Real),
+  @MeasureTheory.Integrable.{0, 0} Complex
+    (@UniformSpace.toTopologicalSpace.{0} Complex
+      (@PseudoMetricSpace.toUniformSpace.{0} Complex
+        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+    (@ESeminormedAddMonoid.toContinuousENorm.{0} Complex
+      (@UniformSpace.toTopologicalSpace.{0} Complex
+        (@PseudoMetricSpace.toUniformSpace.{0} Complex
+          (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+            (@SeminormedCommRing.toSeminormedRing.{0} Complex
+              (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+      (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Complex
+        (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Complex
+          (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Complex
+            (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Complex
+              (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Complex
+                (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                  (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))))
+    Real (@MeasureTheory.MeasureSpace.toMeasurableSpace.{0} Real Real.measureSpace)
+    (fun (r : Real) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (LFunctionGaussian.gaussHat b α (Complex.ofReal r)) (Complex.ofReal (LFunctionGaussian.digammaWeight κ r)))
+    (@MeasureTheory.MeasureSpace.volume.{0} Real Real.measureSpace)
+@LFunctionGaussian.summable_primePowerSum : ∀ {q : Nat}
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α : Real),
+  @Summable.{0, 0} Complex Nat Complex.instAddCommMonoid
+    (@UniformSpace.toTopologicalSpace.{0} Complex
+      (@PseudoMetricSpace.toUniformSpace.{0} Complex
+        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+    (fun (n : Nat) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (Complex.ofReal
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@DFunLike.coe.{1, 1, 1} (@ArithmeticFunction.{0} Real Real.instZero) Nat (fun (x : Nat) => Real)
+              (@ArithmeticFunction.instFunLikeNat.{0} Real Real.instZero) ArithmeticFunction.vonMangoldt n)
+            (Real.sqrt (@Nat.cast.{0} Real Real.instNatCast n))))
+        (@HAdd.hAdd.{0, 0, 0} Complex Complex Complex (@instHAdd.{0} Complex Complex.instAdd)
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@DirichletCharacter.{0} Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                q)
+              (ZMod q) (fun (x : ZMod q) => Complex)
+              (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                  (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+              χ
+              (@Nat.cast.{0} (ZMod q)
+                (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                  (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                    (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                n))
+            (LFunctionGaussian.gauss b α (Real.log (@Nat.cast.{0} Real Real.instNatCast n))))
+          (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+            (@DFunLike.coe.{1, 1, 1}
+              (@RingHom.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              Complex (fun (x : Complex) => Complex)
+              (@RingHom.instFunLike.{0, 0} Complex Complex
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring))
+                (@Semiring.toNonAssocSemiring.{0} Complex
+                  (@CommSemiring.toSemiring.{0} Complex Complex.instCommSemiring)))
+              (@starRingEnd.{0} Complex Complex.instCommSemiring Complex.instStarRing)
+              (@DFunLike.coe.{1, 1, 1}
+                (@DirichletCharacter.{0} Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+                  q)
+                (ZMod q) (fun (x : ZMod q) => Complex)
+                (@MulChar.instFunLike.{0, 0} (ZMod q) (@CommRing.toCommMonoid.{0} (ZMod q) (ZMod.commRing q)) Complex
+                  (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+                    (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField))))
+                χ
+                (@Nat.cast.{0} (ZMod q)
+                  (@AddMonoidWithOne.toNatCast.{0} (ZMod q)
+                    (@AddGroupWithOne.toAddMonoidWithOne.{0} (ZMod q)
+                      (@Ring.toAddGroupWithOne.{0} (ZMod q) (@CommRing.toRing.{0} (ZMod q) (ZMod.commRing q)))))
+                  n)))
+            (LFunctionGaussian.gauss b α
+              (@Neg.neg.{0} Real Real.instNeg (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))))))
+    (SummationFilter.unconditional.{0} Nat)
+@LFunctionGaussian.summable_zero_sum : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ)
+  {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α : Real),
+  @Summable.{0, 0} Complex
+    (@Set.Elem.{0} Complex
+      (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ))
+    Complex.instAddCommMonoid
+    (@UniformSpace.toTopologicalSpace.{0} Complex
+      (@PseudoMetricSpace.toUniformSpace.{0} Complex
+        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+    (fun
+        (ρ :
+          @Set.Elem.{0} Complex
+            (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ)) =>
+      @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (@Nat.cast.{0} Complex Complex.instNatCast
+          (@LFunctionGaussian.zeroMultL q inst χ
+            (@Subtype.val.{1} Complex
+              (fun (x : Complex) =>
+                @Membership.mem.{0, 0} Complex (Set.{0} Complex) (@Set.instMembership.{0} Complex)
+                  (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ) x)
+              ρ)))
+        (LFunctionGaussian.gaussHat b α
+          (LFunctionGaussian.gammaOf
+            (@Subtype.val.{1} Complex
+              (fun (x : Complex) =>
+                @Membership.mem.{0, 0} Complex (Set.{0} Complex) (@Set.instMembership.{0} Complex)
+                  (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ) x)
+              ρ))))
+    (SummationFilter.unconditional.{0}
+      (@Set.Elem.{0} Complex
+        (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ)))
+@LFunctionGaussian.gaussian_explicit_formula : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ)
+  {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α : Real),
+  @Eq.{1} Complex
+    (@tsum.{0, 0} Complex
+      (@Set.Elem.{0} Complex
+        (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ))
+      Complex.instAddCommMonoid
+      (@UniformSpace.toTopologicalSpace.{0} Complex
+        (@PseudoMetricSpace.toUniformSpace.{0} Complex
+          (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+            (@SeminormedCommRing.toSeminormedRing.{0} Complex
+              (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
+      (fun
+          (ρ :
+            @Set.Elem.{0} Complex
+              (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ)) =>
+        @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+          (@Nat.cast.{0} Complex Complex.instNatCast
+            (@LFunctionGaussian.zeroMultL q inst χ
+              (@Subtype.val.{1} Complex
+                (fun (x : Complex) =>
+                  @Membership.mem.{0, 0} Complex (Set.{0} Complex) (@Set.instMembership.{0} Complex)
+                    (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ) x)
+                ρ)))
+          (LFunctionGaussian.gaussHat b α
+            (LFunctionGaussian.gammaOf
+              (@Subtype.val.{1} Complex
+                (fun (x : Complex) =>
+                  @Membership.mem.{0, 0} Complex (Set.{0} Complex) (@Set.instMembership.{0} Complex)
+                    (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ) x)
+                ρ))))
+      (SummationFilter.unconditional.{0}
+        (@Set.Elem.{0} Complex
+          (@Set.ofPred.{0} Complex fun (ρ : Complex) => @LFunctionGaussian.IsNontrivialZeroL q inst χ ρ))))
+    (@LFunctionGaussian.arithSide q χ b α)
+@LFunctionGaussian.GRH_iff_arithSide_nonneg : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ),
+  Iff (@LFunctionGaussian.GRH q inst χ)
+    (∀ (b : Real),
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+        @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          ∀ (α : Real),
+            @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (Complex.re (@LFunctionGaussian.arithSide q χ b α)))
+@LFunctionGaussian.twoPoint_of_GRH : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ)
+  (hG : @LFunctionGaussian.GRH q inst χ) {b : Real}
+  (hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)
+  (α h : Real),
+  @LE.le.{0} Real Real.instLE
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (Complex.re
+        (@LFunctionGaussian.arithSide q χ b
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) α h)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (Real.exp
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@HPow.hPow.{0, 0, 0} Real Nat Real
+              (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) h
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@OfNat.ofNat.{0} Real (nat_lit 2)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+              b)))
+        (Complex.re (@LFunctionGaussian.arithSide q χ b α)))
+      (Complex.re
+        (@LFunctionGaussian.arithSide q χ b
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) α
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@OfNat.ofNat.{0} Real (nat_lit 2)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+              h)))))
+@LFunctionGaussian.GRH_iff_twoPoint : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ)
+  (hseed :
+    ∀ (b : Real),
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+        @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          @Exists.{1} Real fun (α₀ : Real) =>
+            @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (Complex.re (@LFunctionGaussian.arithSide q χ b α₀))),
+  Iff (@LFunctionGaussian.GRH q inst χ)
+    (∀ (b : Real),
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+        @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          ∀ (α h : Real),
+            @LE.le.{0} Real Real.instLE
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (Complex.re
+                  (@LFunctionGaussian.arithSide q χ b
+                    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) α h)))
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (Real.exp
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                      (@HPow.hPow.{0, 0, 0} Real Nat Real
+                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) h
+                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                        (@OfNat.ofNat.{0} Real (nat_lit 2)
+                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+                        b)))
+                  (Complex.re (@LFunctionGaussian.arithSide q χ b α)))
+                (Complex.re
+                  (@LFunctionGaussian.arithSide q χ b
+                    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) α
+                      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                        (@OfNat.ofNat.{0} Real (nat_lit 2)
+                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+                        h))))))
+@LFunctionGaussian.GRH_iff_arithSide_bound : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ),
+  Iff (@LFunctionGaussian.GRH q inst χ)
+    (∀ (α : Real),
+      @Exists.{1} Real fun (C : Real) =>
+        ∀ (b : Real),
+          @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+            @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+              @LE.le.{0} Real Real.instLE
+                (@Norm.norm.{0} Complex Complex.instNorm (@LFunctionGaussian.arithSide q χ b α))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (Real.sqrt
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) Real.pi b))
+                  C))
+@LFunctionGaussian.GRH_iff_primePowerSum_bound : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ),
+  Iff (@LFunctionGaussian.GRH q inst χ)
+    (∀ (α : Real),
+      @Exists.{1} Real fun (C : Real) =>
+        ∀ (b : Real),
+          @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+            @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+              @LE.le.{0} Real Real.instLE
+                (@Norm.norm.{0} Complex Complex.instNorm (@LFunctionGaussian.primePowerSum q χ b α))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (Real.sqrt
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) Real.pi b))
+                  C))
+@LFunctionGaussian.GRH_iff_primeSum_bound : ∀ {q : Nat}
+  [inst : @NeZero.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) q]
+  (χ :
+    @DirichletCharacter.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q)
+  (hq : @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) q)
+  (hprim :
+    @DirichletCharacter.IsPrimitive.{0} Complex
+      (@CommGroupWithZero.toCommMonoidWithZero.{0} Complex
+        (@Semifield.toCommGroupWithZero.{0} Complex (@Field.toSemifield.{0} Complex Complex.instField)))
+      q χ),
+  Iff (@LFunctionGaussian.GRH q inst χ)
+    (∀ (α : Real),
+      @Exists.{1} Real fun (C : Real) =>
+        ∀ (b : Real),
+          @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+            @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+              @LE.le.{0} Real Real.instLE
+                (@Norm.norm.{0} Complex Complex.instNorm (@LFunctionGaussian.primeSum q χ b α))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (Real.sqrt
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) Real.pi b))
+                  C))
+@LFunctionGaussian.norm_archTerm_le : ∀ {κ : Nat}
+  (hκ : @LE.le.{0} Nat instLENat κ (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))),
+  @Exists.{1} Real fun (C : Real) =>
+    And (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+      (∀ (α b : Real),
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b →
+          @LE.le.{0} Real Real.instLE b (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+            @LE.le.{0} Real Real.instLE (@Norm.norm.{0} Complex Complex.instNorm (LFunctionGaussian.archTerm κ b α))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (Real.sqrt
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) Real.pi b))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@OfNat.ofNat.{0} Real (nat_lit 9)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 9) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))))))
+                    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                      (@OfNat.ofNat.{0} Real (nat_lit 2)
+                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+                      (@HPow.hPow.{0, 0, 0} Real Nat Real
+                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) α
+                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))

@@ -1,0 +1,24 @@
+source closure of lg/ in zeta23: 106 modules, 36279 lines
+modules Zeta23.* in this repository: 105
+in the source closure, not in this repository: ['Zeta23.FromPNTPlus.Tactic.AdditiveCombination']
+in this repository, not in the source closure: []
+files of lg/: 16 | all present here: True
+ported files compared: 121 | identical to the mechanical port of the source: 107 | with further edits: 14
+  edited: Zeta23/Analytic/RectangleLogDeriv.lean | lines removed: 2 | lines added: 2
+  edited: Zeta23/FromPNTPlus/EulerMaclaurin.lean | lines removed: 0 | lines added: 1
+  edited: Zeta23/FromPNTPlus/Mertens.lean | lines removed: 0 | lines added: 1
+  edited: Zeta23/FromPNTPlus/ResidueCalcOnRectangles.lean | lines removed: 2 | lines added: 1
+  edited: Zeta23/FromPNTPlus/StrongPNTPrefix.lean | lines removed: 3 | lines added: 7
+  edited: Zeta23/FromPNTPlus/ZetaBounds.lean | lines removed: 0 | lines added: 1
+  edited: Zeta23/GammaFacts/IntMu.lean | lines removed: 4 | lines added: 4
+  edited: Zeta23/GammaFacts/StirlingVert.lean | lines removed: 0 | lines added: 1
+  edited: Zeta23/RvM/GammaSide.lean | lines removed: 1 | lines added: 1
+  edited: Zeta23/ThmE/CountByIntegralChi.lean | lines removed: 2 | lines added: 2
+  edited: Zeta23/ThmE/GammaSideChi.lean | lines removed: 1 | lines added: 1
+  edited: Zeta23/ThmE/IntMuChi.lean | lines removed: 2 | lines added: 2
+  edited: Zeta23/WeilEF/GammaRBracket.lean | lines removed: 1 | lines added: 1
+  edited: Zeta23/WeilEF/Landau.lean | lines removed: 3 | lines added: 3
+total over edited files: lines removed 21 | lines added 28
+.lean files: 127 | lines: 42880 | without module header: [] | over 10,000 lines: [] | longest: 3071 lines
+Challenge.lean: 183 lines, 9883 bytes
+keyword hits outside comments (file, keyword, count): [('Challenge.lean', 'sorry', 12)]

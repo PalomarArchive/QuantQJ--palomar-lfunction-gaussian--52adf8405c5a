@@ -1,0 +1,620 @@
+✔ [9047/9177] Built Zeta23.FromPNTPlus.ZetaConj (5.4s)
+✔ [9048/9177] Built Zeta23.LinAlg.PosIndex (6.1s)
+✔ [9049/9177] Built Zeta23.Prelude.InstancePriorities (3.5s)
+✔ [9050/9177] Built Zeta23.Defs (6.7s)
+✔ [9051/9177] Built Zeta23.FromPNTPlus.Rectangle (6.4s)
+✔ [9052/9177] Built Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic (3.9s)
+✔ [9053/9177] Built Zeta23.FromPNTPlus.Auxiliary (4.2s)
+✔ [9054/9177] Built Zeta23.Tail.Basic (4.2s)
+✔ [9055/9177] Built Zeta23.FromPNTPlus.EulerMaclaurin (4.8s)
+✔ [9056/9177] Built Zeta23.Defs.LeafIntegrals (6.8s)
+✔ [9057/9177] Built Zeta23.FromPNTPlus.Sobolev (6.9s)
+✔ [9058/9177] Built Zeta23.LinAlg.HermitianPosPart (3.7s)
+✔ [9059/9177] Built Zeta23.RvM.BacklundDefs (3.6s)
+✔ [9060/9177] Built Zeta23.LinAlg.VonNeumann (4.1s)
+✔ [9061/9177] Built Zeta23.PrimeSideTemp (3.3s)
+⚠ [9062/9177] Built Zeta23.FromPNTPlus.StrongPNTPrefix (5.0s)
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:72:71: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:216:9: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:290:14: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:298:14: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:357:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:382:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:404:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:446:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9063/9177] Built Zeta23.GammaFacts (3.3s)
+✔ [9064/9177] Built Zeta23.Poisson.PaperFT (3.3s)
+✔ [9065/9177] Built Zeta23.Defs.Counting (3.4s)
+✔ [9066/9177] Built Zeta23.Hypotheses (3.5s)
+✔ [9067/9177] Built Zeta23.ExplicitFormula (5.4s)
+✔ [9068/9177] Built Zeta23.Tail.Grid (3.5s)
+✔ [9069/9177] Built Zeta23.FromPNTPlus.Mertens (3.6s)
+✔ [9070/9177] Built Zeta23.FromPNTPlus.ResidueCalcOnRectangles (6.5s)
+✔ [9071/9177] Built Zeta23.Tail.Count (5.6s)
+✔ [9072/9177] Built Zeta23.LinAlg.Sylvester (4.5s)
+⚠ [9073/9177] Built Zeta23.FromPNTPlus.Fourier (4.6s)
+warning: Zeta23/FromPNTPlus/Fourier.lean:39:94: This simp argument is unused:
+  Circle.norm_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9074/9177] Built Zeta23.TracesBoundsE (3.6s)
+✔ [9075/9177] Built HorizontalDecay (14s)
+⚠ [9076/9177] Built ExplicitFormula (14s)
+warning: ExplicitFormula.lean:70:19: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [9077/9177] Built Challenge (17s)
+warning: Challenge.lean:94:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:108:8: declaration uses `sorry`
+warning: Challenge.lean:116:8: declaration uses `sorry`
+warning: Challenge.lean:124:8: declaration uses `sorry`
+warning: Challenge.lean:132:8: declaration uses `sorry`
+warning: Challenge.lean:138:8: declaration uses `sorry`
+warning: Challenge.lean:147:8: declaration uses `sorry`
+warning: Challenge.lean:156:8: declaration uses `sorry`
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:169:8: declaration uses `sorry`
+warning: Challenge.lean:176:8: declaration uses `sorry`
+✔ [9079/9177] Built Statements (17s)
+⚠ [9081/9177] Built RealSideBound (14s)
+warning: RealSideBound.lean:40:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9082/9177] Built ExpSumLowerBound (17s)
+warning: ExpSumLowerBound.lean:80:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ExpSumLowerBound.lean:99:10: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+warning: ExpSumLowerBound.lean:134:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ExpSumLowerBound.lean:137:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ExpSumLowerBound.lean:141:8: Unused tactic linter: `skip` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ExpSumLowerBound.lean:154:2: Unused tactic linter: `skip` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9083/9177] Built Zeta23.LinAlg.RankTrace (5.4s)
+warning: Zeta23/LinAlg/RankTrace.lean:83:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/LinAlg/RankTrace.lean:86:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/LinAlg/RankTrace.lean:107:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/LinAlg/RankTrace.lean:109:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [9084/9177] Built Zeta23.GammaFacts.Series (4.8s)
+⚠ [9085/9177] Built Zeta23.RvM.Halving (4.5s)
+warning: Zeta23/RvM/Halving.lean:62:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/RvM/Halving.lean:72:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/RvM/Halving.lean:80:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9086/9177] Built PrimePowerBound (15s)
+warning: PrimePowerBound.lean:319:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [9087/9177] Built Zeta23.ThmE.Hypotheses (4.3s)
+⚠ [9088/9177] Built Zeta23.Statement (4.5s)
+warning: Zeta23/Statement.lean:158:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9089/9177] Built Zeta23.Hypotheses.GzGp (4.5s)
+✔ [9090/9177] Built Zeta23.LinAlg.Weyl (4.4s)
+✔ [9091/9177] Built Zeta23.Analytic.RectangleLogDeriv (5.0s)
+✔ [9092/9177] Built Zeta23.Tail.RankOne (4.6s)
+✔ [9093/9177] Built Zeta23.LinAlg.Inertia (4.8s)
+✔ [9094/9177] Built Zeta23.ExplicitFormula.Bridge (6.7s)
+✔ [9095/9177] Built Zeta23.WeilEF.GammaRBracket (5.4s)
+✔ [9096/9177] Built Zeta23.PrimeSideA.Defs (9.9s)
+✔ [9097/9177] Built Zeta23.ThmE.TracesHypChi (4.9s)
+✔ [9098/9177] Built Zeta23.ThmE.Statement (5.7s)
+✔ [9099/9177] Built Zeta23.WeilEF.XiLogDeriv (4.9s)
+✔ [9100/9177] Built Zeta23.Analytic.Stirling (7.4s)
+⚠ [9101/9177] Built Zeta23.Statement.Seam (5.3s)
+warning: Zeta23/Statement/Seam.lean:69:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+✔ [9102/9177] Built Zeta23.LinAlg (4.3s)
+⚠ [9103/9177] Built Zeta23.ZetaReflect (5.0s)
+warning: Zeta23/ZetaReflect.lean:101:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9104/9177] Built Reduction (9.6s)
+warning: Reduction.lean:111:8: Overlapping instance parameters in `hilbert_polya_reduction_selfAdjoint`:
+
+⚠️ `[CStarAlgebra A]` and `[StarModule ℂ A]` each imply `[StarModule ℂ A]`.
+💡️ Of these, `[StarModule ℂ A]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+✔ [9105/9177] Built Zeta23.Chebyshev (11s)
+✔ [9106/9177] Built Zeta23.Assembly.Inputs (2.9s)
+✔ [9107/9177] Built Zeta23.Statement.SeamClosed (3.1s)
+⚠ [9108/9177] Built Zeta23.ThmE.SeamL (3.6s)
+warning: Zeta23/ThmE/SeamL.lean:99:43: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Zeta23/ThmE/SeamL.lean:347:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+ℹ [9109/9177] Built Zeta23.GammaFacts.Mu (5.7s)
+info: Zeta23/GammaFacts/Mu.lean:147:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9110/9177] Built Zeta23.FromPNTPlus.ZetaBounds (14s)
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:870:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:963:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1103:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1110:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1116:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1126:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1130:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1146:54: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1168:22: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1180:15: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1180:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1196:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1846:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1848:45: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1851:28: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1855:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1911:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1917:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2102:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2895:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2907:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2951:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2962:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+✔ [9111/9177] Built Zeta23.RvM.Defs (4.2s)
+✔ [9112/9177] Built Zeta23.RvM.CountByIntegral (4.5s)
+⚠ [9113/9177] Built Zeta23.Tail (5.7s)
+warning: Zeta23/Tail.lean:300:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/Tail.lean:409:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9114/9177] Built Zeta23.ThmE.CountByIntegralChi (5.3s)
+✔ [9115/9177] Built Zeta23.RvM.ZetaGrowth (6.3s)
+⚠ [9116/9177] Built TestFunctions (10s)
+warning: TestFunctions.lean:391:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [9117/9177] Built Zeta23.PrimeSideA.Basic (15s)
+ℹ [9118/9177] Built Zeta23.GammaFacts.StirlingVert (7.7s)
+info: Zeta23/GammaFacts/StirlingVert.lean:463:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9119/9177] Built Zeta23.RvM.Fold (5.1s)
+✔ [9120/9177] Built Zeta23.RvM.GammaSide (6.8s)
+✔ [9121/9177] Built Zeta23.ThmE.LGrowth (4.3s)
+✔ [9122/9177] Built Zeta23.PiFacts (14s)
+✔ [9123/9177] Built Zeta23.ThmE.FoldChi (3.6s)
+⚠ [9124/9177] Built Zeta23.Assembly (15s)
+warning: Zeta23/Assembly.lean:895:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/Assembly.lean:968:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/Assembly.lean:972:90: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9125/9177] Built Zeta23.ThmE.GammaSideChi (4.0s)
+✔ [9126/9177] Built Zeta23.WeilEF.VerticalLine (7.3s)
+✔ [9127/9177] Built Zeta23.RvM.LocalCount (8.0s)
+⚠ [9128/9177] Built Zeta23.WeilEF.Landau (9.4s)
+warning: Zeta23/WeilEF/Landau.lean:48:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:48:23: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:57:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:57:23: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/WeilEF/Landau.lean:76:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:76:21: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/WeilEF/Landau.lean:179:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:179:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/WeilEF/Landau.lean:207:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/WeilEF/Landau.lean:207:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/WeilEF/Landau.lean:351:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Zeta23/WeilEF/Landau.lean:447:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9129/9177] Built GaussianTest (9.2s)
+warning: GaussianTest.lean:231:14: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [abs_of_pos hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaussianTest.lean:358:33: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_two, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaussianTest.lean:446:41: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaussianTest.lean:614:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: GaussianTest.lean:616:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [9130/9177] Built Zeta23.PrimeSideA.EndsCore (8.6s)
+⚠ [9131/9177] Built Zeta23.WeilEF.ZeroSummability (4.5s)
+warning: Zeta23/WeilEF/ZeroSummability.lean:199:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9132/9177] Built Zeta23.ThmE.LandauChi (5.5s)
+✔ [9133/9177] Built Zeta23.WeilEF.ZeroSummabilityGen (2.9s)
+✔ [9134/9177] Built Zeta23.ThmE.AssemblyQ (9.0s)
+✔ [9135/9177] Built Zeta23.WeilEF.GoodHeights (8.9s)
+⚠ [9136/9177] Built Zeta23.ThmE.VerticalLineChi (3.7s)
+warning: Zeta23/ThmE/VerticalLineChi.lean:154:71: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Zeta23/ThmE/VerticalLineChi.lean:191:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9137/9177] Built Zeta23.ThmE.GzGpChi (3.3s)
+✔ [9138/9177] Built Zeta23.PrimeSideA.EndsWeighted (7.2s)
+⚠ [9139/9177] Built Zeta23.ThmE.ContourChi (3.5s)
+warning: Zeta23/ThmE/ContourChi.lean:84:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9140/9177] Built Zeta23.WeilEF.Contour (4.2s)
+warning: Zeta23/WeilEF/Contour.lean:79:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9141/9177] Built Zeta23.RvM.ReZeroCount (14s)
+warning: Zeta23/RvM/ReZeroCount.lean:282:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+✔ [9142/9177] Built Zeta23.WeilEF.ZeroSumLimit (3.1s)
+⚠ [9143/9177] Built Zeta23.PrimeSideA.EndsE1 (14s)
+warning: Zeta23/PrimeSideA/EndsE1.lean:336:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9144/9177] Built Zeta23.WeilEF.FullLine (6.2s)
+✔ [9145/9177] Built AbstractGaussianCriterion (19s)
+✔ [9146/9177] Built Zeta23.PrimeSideA.EndsNu (9.8s)
+✔ [9147/9177] Built Zeta23.ThmE.LocalCountChi (9.3s)
+✔ [9148/9177] Built Zeta23.WeilEF.Horizontal (5.5s)
+✔ [9149/9177] Built Zeta23.GammaFacts.IntMu (41s)
+✔ [9150/9177] Built Zeta23.GammaFacts.Complete (2.1s)
+✔ [9151/9177] Built Zeta23.WeilEF.FullLineAssembly (2.0s)
+✔ [9152/9177] Built Zeta23.PrimeSideA.EndsE2 (7.7s)
+ℹ [9153/9177] Built Zeta23.WeilEF.Main (3.5s)
+info: Zeta23/WeilEF/Main.lean:48:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9154/9177] Built Zeta23.ThmE.FullLineChi (9.5s)
+✔ [9155/9177] Built Zeta23.PrimeSideA.Ends (5.7s)
+✔ [9156/9177] Built Zeta23.ThmE.FullLineChiFold (2.0s)
+✔ [9157/9177] Built Zeta23.ThmE.IntMuChi (31s)
+ℹ [9158/9177] Built Zeta23.ThmE.GammaFactsChiProof (3.4s)
+info: Zeta23/ThmE/GammaFactsChiProof.lean:218:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Zeta23/ThmE/GammaFactsChiProof.lean:282:17: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9159/9177] Built Zeta23.ThmE.FullLineChiProof (5.3s)
+warning: Zeta23/ThmE/FullLineChiProof.lean:426:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Zeta23/ThmE/FullLineChiProof.lean:428:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9160/9177] Built Zeta23.ThmE.HorizontalChi (5.4s)
+✔ [9161/9177] Built Zeta23.ThmE.FullLineChiAssembly (3.0s)
+✔ [9162/9177] Built Zeta23.ThmE.PrimeSideChi (76s)
+⚠ [9163/9177] Built Zeta23.ThmE.EFLitChi (7.3s)
+warning: Zeta23/ThmE/EFLitChi.lean:140:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9164/9177] Built Zeta23.ThmE.MainChi (8.2s)
+✔ [9166/9177] Built LGauss.Limit (6.2s)
+✔ [9167/9177] Built LGauss.Abstract (15s)
+✔ [9168/9177] Built LGauss.Dirichlet (5.6s)
+✔ [9169/9177] Built LGauss.Product (14s)
+⚠ [9170/9177] Built LGauss.Sqrt5 (4.8s)
+warning: LGauss/Sqrt5.lean:65:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [9171/9177] Built LGauss (4.2s)
+ℹ [9172/9177] Built AxiomCheck (4.4s)
+info: AxiomCheck.lean:10:0: 'LGauss.gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:11:0: 'LGauss.summable_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:12:0: 'LGauss.summable_primePowerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:13:0: 'LGauss.integrable_archTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:15:0: 'LGauss.zeros_stripFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:16:0: 'LGauss.GRH_iff_im_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:18:0: 'LGauss.GRH_iff_arithSide_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:20:0: 'LGauss.twoPoint_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:21:0: 'LGauss.GRH_of_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:22:0: 'LGauss.GRH_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:24:0: 'LGauss.GRH_iff_arithSide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:25:0: 'LGauss.norm_archTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:26:0: 'LGauss.GRH_iff_primePowerSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:27:0: 'LGauss.GRH_iff_primeSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:29:0: 'LGauss.zeta_gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:30:0: 'LGauss.χ₅_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:31:0: 'LGauss.χ₅_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:32:0: 'LGauss.zerosK_stripFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:33:0: 'LGauss.gaussian_explicit_formula_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:34:0: 'LGauss.RHzetaL5_iff_arithSideK_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:35:0: 'LGauss.twoPoint_of_RHzetaL5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:36:0: 'LGauss.RHzetaL5_of_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:37:0: 'LGauss.RHzetaL5_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:38:0: 'LGauss.RHzetaL5_iff_arithSideK_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomCheck.lean:39:0: 'LGauss.RHzetaL5_iff_pole_primeSumK_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9174/9177] Built Solution (4.5s)
+ℹ [9176/9177] Built Verify (4.4s)
+info: Verify.lean:163:0: 'LFunctionGaussian.gaussHat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:164:0: 'LFunctionGaussian.integrable_archTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:165:0: 'LFunctionGaussian.summable_primePowerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:166:0: 'LFunctionGaussian.summable_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:167:0: 'LFunctionGaussian.gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:168:0: 'LFunctionGaussian.GRH_iff_arithSide_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:169:0: 'LFunctionGaussian.twoPoint_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:170:0: 'LFunctionGaussian.GRH_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:171:0: 'LFunctionGaussian.GRH_iff_arithSide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:172:0: 'LFunctionGaussian.GRH_iff_primePowerSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:173:0: 'LFunctionGaussian.GRH_iff_primeSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:174:0: 'LFunctionGaussian.norm_archTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:175:0: 'Verify.gaussHat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:176:0: 'Verify.integrable_archTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:177:0: 'Verify.summable_primePowerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:178:0: 'Verify.summable_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:179:0: 'Verify.gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:180:0: 'Verify.GRH_iff_arithSide_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:181:0: 'Verify.twoPoint_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:182:0: 'Verify.GRH_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:183:0: 'Verify.GRH_iff_arithSide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:184:0: 'Verify.GRH_iff_primePowerSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:185:0: 'Verify.GRH_iff_primeSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:186:0: 'Verify.norm_archTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:187:0: 'Verify.solution_gaussHat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:188:0: 'Verify.solution_integrable_archTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:189:0: 'Verify.solution_summable_primePowerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:190:0: 'Verify.solution_summable_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:191:0: 'Verify.solution_gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:192:0: 'Verify.solution_GRH_iff_arithSide_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:193:0: 'Verify.solution_twoPoint_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:194:0: 'Verify.solution_GRH_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:195:0: 'Verify.solution_GRH_iff_arithSide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:196:0: 'Verify.solution_GRH_iff_primePowerSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:197:0: 'Verify.solution_GRH_iff_primeSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:198:0: 'Verify.solution_norm_archTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:203:0: 'LGauss.zeros_stripFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:204:0: 'LGauss.GRH_iff_im_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:205:0: 'LGauss.GRH_of_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:206:0: 'LGauss.zeta_gaussian_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:207:0: 'LGauss.χ₅_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:208:0: 'LGauss.χ₅_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:209:0: 'LGauss.zerosK_stripFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:210:0: 'LGauss.gaussian_explicit_formula_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:211:0: 'LGauss.RHzetaL5_iff_arithSideK_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:212:0: 'LGauss.twoPoint_of_RHzetaL5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:213:0: 'LGauss.RHzetaL5_of_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:214:0: 'LGauss.RHzetaL5_iff_twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:215:0: 'LGauss.RHzetaL5_iff_arithSideK_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:216:0: 'LGauss.RHzetaL5_iff_pole_primeSumK_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9177 jobs).

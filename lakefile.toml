@@ -1,0 +1,50 @@
+name = "lfunctionGaussianPalomar"
+version = "0.1.0"
+defaultTargets = ["Zeta23", "LGauss", "Challenge", "Solution", "Statements", "Verify"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+# Vendored part of anthropics/formal-math, folder zeta23 (see NOTICE and PORTING.md).
+[[lean_lib]]
+name = "Zeta23"
+globs = ["Zeta23.+"]
+
+# Gaussian explicit formula and criteria.
+[[lean_lib]]
+name = "LGauss"
+roots = [
+  "ExplicitFormula",
+  "HorizontalDecay",
+  "Reduction",
+  "TestFunctions",
+  "GaussianTest",
+  "RealSideBound",
+  "ExpSumLowerBound",
+  "AbstractGaussianCriterion",
+  "PrimePowerBound",
+  "LGauss",
+  "AxiomCheck",
+]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Statements"
+roots = ["Statements"]
+
+[[lean_lib]]
+name = "Verify"
+roots = ["Verify"]

@@ -1,0 +1,25 @@
+$ grep -rnwE "sorry|axiom|native_decide|admit" --include="*.lean" . (excluding .lake)
+ExplicitFormula.lean:36:No `sorry`, no custom axioms.
+Reduction.lean:46:No `sorry`, no custom axioms.
+Zeta23/ExplicitFormula.lean:90:(structure field in Hypotheses.lean), never a Lean axiom. -/
+Zeta23/ThmE/TracesHypChi.lean:11:explicit hypothesis of the Theorem E assembly, never a Lean axiom.
+Zeta23/PrimeSideA/Basic.lean:43:## Hypotheses consumed (all proved elsewhere in the repository; none is a Lean axiom)
+Zeta23/PrimeSideTemp.lean:32:* It is **not** a Lean `axiom`.  `PrimeSideB.lean` proves
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:4:PrimeNumberTheoremAnd/StrongPNT.lean (sorry-free prefix, truncated before JBlaschke/ZeroInequality).
+Zeta23/FromPNTPlus/Mertens.lean:31:  * truncated after E₁Λ.bounded' (everything later — the sorry'd E₁Λ.bounded,
+Zeta23/FromPNTPlus/Mertens.lean:32:    the prime-form/second/third theorems — is not ported; no sorry enters);
+Zeta23/Hypotheses.lean:7:Zeta23/Hypotheses.lean — the hypothesis ("axiom") boundary.
+Zeta23/Hypotheses.lean:15:axiom declarations anywhere in this project: hypotheses are fields of the Prop-valued structure
+TestFunctions.lean:40:No `sorry`, no custom axioms.
+Challenge.lean:96:  sorry
+Challenge.lean:102:  sorry
+Challenge.lean:112:  sorry
+Challenge.lean:120:  sorry
+Challenge.lean:128:  sorry
+Challenge.lean:134:  sorry
+Challenge.lean:142:  sorry
+Challenge.lean:152:  sorry
+Challenge.lean:159:  sorry
+Challenge.lean:165:  sorry
+Challenge.lean:172:  sorry
+Challenge.lean:179:  sorry
